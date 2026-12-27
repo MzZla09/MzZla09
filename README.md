@@ -1,6 +1,6 @@
 # Andre Piero Meza Poma
 
-**Desarrollador web** · 🇵🇪 Lima, Perú · 20 años
+**Desarrollador web** · 20 años
 
 Soy egresado de Ingeniería de Software con IA en SENATI. Desarrollo aplicaciones web para gestionar inventarios, organizar documentos y automatizar tareas repetitivas.
 
